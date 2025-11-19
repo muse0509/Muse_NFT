@@ -1,0 +1,26 @@
+{
+  "program": {
+    "candyMachine": "",
+    "candyGuard": "",
+    "candyMachineCreator": "",
+    "collectionMint": "GYRkgmdEdi29wQht2w2JP96PNkehhdcaCvaguGVQV7e4"
+  },
+  "items": {
+    "-1": {
+      "name": "Bronze Collection",
+      "image_hash": "21252797f69dbf541bad56ba8f5597aba3758b2ebdbb7fc89dc545b3c2ddd8ab",
+      "image_link": "https://gateway.irys.xyz/hmng7yQgF4i6s1PFpXCyclp_9bQCe3cC_FEQP-nI_wY?ext=png",
+      "metadata_hash": "9f633769dc0a0a519b7087f4aafc2118b89a70ba05e3c2e66fef54656352d1d8",
+      "metadata_link": "https://gateway.irys.xyz/DRnKld0ONfOtupepCEcMGAeWlOB0M0I1Ml61EU4RPSQ",
+      "onChain": true
+    },
+    "0": {
+      "name": "Bronze Supporter",
+      "image_hash": "855e332635e19666f8ad79e96737d26245f7828c929041a202d3a9b5595176e9",
+      "image_link": "https://gateway.irys.xyz/51zqQls_fwt8HJhfNIxToo1W8JGyMc5vRT-aFOcVuXw?ext=png",
+      "metadata_hash": "e6a976ce4672a1aaf5dcc150f15febcb3acc56e24b5bc56bedceac1afe4faea0",
+      "metadata_link": "https://gateway.irys.xyz/ipj_3KUQiIVne5njZR9-vjFlY7HK-d02IcLYw04L-nE",
+      "onChain": false
+    }
+  }
+}

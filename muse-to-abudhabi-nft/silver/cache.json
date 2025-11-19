@@ -1,0 +1,26 @@
+{
+  "program": {
+    "candyMachine": "BBomYry7jHxmHNLRtjaFfAPB53Lg8TJ9tkeisUNpqg8Y",
+    "candyGuard": "",
+    "candyMachineCreator": "Fr4hYTwTMeeAkCRgF34WRUT7re9svY3286chUhFWamWB",
+    "collectionMint": "2gg9XUygPpAWjRrX7bjVTieqLEJtzB7G648QT8HbNo61"
+  },
+  "items": {
+    "-1": {
+      "name": "Silver Supporter",
+      "image_hash": "21252797f69dbf541bad56ba8f5597aba3758b2ebdbb7fc89dc545b3c2ddd8ab",
+      "image_link": "https://gateway.irys.xyz/pn9MG9PDx9RghHeDsvRUM9SsQpqS3nh1kKfoDDiKYir?ext=png",
+      "metadata_hash": "c686bb35d6234b6fec4588a21817b3db68c7c77175076c9b10072faea0f8374a",
+      "metadata_link": "https://gateway.irys.xyz/3JzoYWpVjbhDerVgic1pW5xuZ56pu26GGdS74Hzww3A3",
+      "onChain": true
+    },
+    "0": {
+      "name": "Silver Supporter",
+      "image_hash": "87f062a2153a22d7640a2ecc6dcf6add1749b89319ecff172ec21ebcccc1b3e9",
+      "image_link": "https://gateway.irys.xyz/2MwzEq4dTRGQCVh9EqPkeAaTtyPTsmTdqV9MWYbDkSNJ?ext=png",
+      "metadata_hash": "4ee9a88c0b9e331e938e7cd3f28e2529a60084f0346c095ee460f6ab0fe24cbd",
+      "metadata_link": "https://gateway.irys.xyz/J3vQDdmHsi5ivrFrNQ9y655vTT2JozLwHDyZchoVBr8L",
+      "onChain": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Gold Supporter",
+  "symbol": "MUSE",
+  "description": "Send Muse to Abu Dhabi – Gold Playbook Pass NFT collection for the crowdfunding project. This NFT does NOT provide any financial return. Holders support Muse and Axis as they go global, and receive deeper founder-focused utilities such as a detailed report, playbook, templates, and a personalized music performance.",
+  "image": "collection.png",
+  "external_url": "https://x.com/muse_jp_sol",
+  "properties": {
+    "files": [
+      {
+        "uri": "collection.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

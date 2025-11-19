@@ -1,0 +1,16 @@
+{
+  "name": "Bronze Collection",
+  "symbol": "MUSE",
+  "description": "Send Muse to Abu Dhabi – Bronze Supporter collection.",
+  "image": "collection.png",
+  "external_url": "https://x.com/muse_jp_sol",
+  "properties": {
+    "files": [
+      {
+        "uri": "collection.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

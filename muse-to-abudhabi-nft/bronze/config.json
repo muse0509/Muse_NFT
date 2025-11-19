@@ -1,0 +1,30 @@
+{
+  "price": 0,
+  "number": 1,
+  "symbol": "MUSE",
+  "sellerFeeBasisPoints": 500,
+  "maxSupply": 0,
+  "isMutable": true,
+  "retainAuthority": true,
+  "isSequential": true,
+  "creators": [
+    {
+      "address": "4N2CNF2FxvW2dAmRLGovJFw72izfKbnp63qGz63Ve7RT",
+      "share": 100
+    }
+  ],
+  "tokenStandard": "nft",
+  "ruleSet": null,
+  "hiddenSettings": null,
+  "uploadMethod": "bundlr",
+  "guards": {
+    "default": {
+      "tokenPayment": {
+        "amount": 10000000,
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "destinationAta": "FqgapeCTsJhZiFRXrdcMZE2c76bPCM4weDKie2pVFTUA"
+      }
+    }
+  },
+  "groupLabel": null
+}

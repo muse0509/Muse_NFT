@@ -1,0 +1,26 @@
+{
+  "program": {
+    "candyMachine": "6DyqN3XokeAV3wUeMw4Ud5xpQbHoSi3QcUkfDTYhBoLL",
+    "candyGuard": "",
+    "candyMachineCreator": "EWtACz7ihcRS1DYwkwWgiURqyUCLL5vDGR3os3HKVaFp",
+    "collectionMint": "EkRMHEawbgn5Ct9w15gcXB4985rc54Qt72YjCtCV2LRm"
+  },
+  "items": {
+    "-1": {
+      "name": "Platinum Supporter",
+      "image_hash": "21252797f69dbf541bad56ba8f5597aba3758b2ebdbb7fc89dc545b3c2ddd8ab",
+      "image_link": "https://gateway.irys.xyz/8RdLVpqe6RSPweG9Mn9ThRZT9tZdxJLmAXn68d87QeHN?ext=png",
+      "metadata_hash": "1e6f2d9bc12cacf59f186f78c4112e0845eb5280db6802583dfd580f9081add8",
+      "metadata_link": "https://gateway.irys.xyz/Fy3iz1tZzgjKytnbUWSAcYRtZop7mmdE7kesNwjNy3bf",
+      "onChain": true
+    },
+    "0": {
+      "name": "Platinum Supporter",
+      "image_hash": "848dcf15178aa62c8cb295c8f32ccaf239eb297aacb81a60a40e74f67b0e5af0",
+      "image_link": "https://gateway.irys.xyz/J5ftSGdDgFrgW8Np1yLoDappsTx6TPNoZ7W4m3ya516a?ext=png",
+      "metadata_hash": "0ddfa773b6df756ad6afe3c78181b9f8f611366a8fea646834176cd5b5691114",
+      "metadata_link": "https://gateway.irys.xyz/6raxK9r6QGrTbJ6jJUE3iUyRycBjQsjMQ7t7pLdjcTeQ",
+      "onChain": true
+    }
+  }
+}

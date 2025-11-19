@@ -1,0 +1,16 @@
+{
+  "name": "Silver Supporter",
+  "symbol": "MUSE",
+  "description": "Send Muse to Abu Dhabi – Silver Learning Pass NFT collection for the crowdfunding project. This NFT does NOT provide any financial return. Holders support a young Japanese founder joining Breakpoint and Solana SEZ Abu Dhabi/Dubai, and receive learning-focused utilities such as mini reports and insights from the journey.",
+  "image": "collection.png",
+  "external_url": "https://x.com/muse_jp_sol",
+  "properties": {
+    "files": [
+      {
+        "uri": "collection.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

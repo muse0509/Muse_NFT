@@ -1,0 +1,24 @@
+{
+    "name": "Silver Supporter",
+    "symbol": "MUSE",
+    "description": "Silver Learning Pass NFT for the 'Muse to AbuDhabi' crowdfunding project. This NFT does NOT provide any financial return. Utilities: supporter channels plus a concise mini report (JP/EN) on Solana SEZ Abu Dhabi, projects, and learnings from the journey.",
+    "image": "0.png",
+    "external_url": "https://example.com/muse-to-abudhabi",
+    "attributes": [
+      { "trait_type": "Tier", "value": "Silver" },
+      { "trait_type": "Access", "value": "Supporter Channels" },
+      { "trait_type": "Content", "value": "Mini report (JP/EN)" },
+      { "trait_type": "Focus", "value": "Learning" },
+      { "trait_type": "Type", "value": "Support / Non-financial" }
+    ],
+    "properties": {
+      "files": [
+        {
+          "uri": "0.png",
+          "type": "image/png"
+        }
+      ],
+      "category": "image"
+    }
+  }
+  

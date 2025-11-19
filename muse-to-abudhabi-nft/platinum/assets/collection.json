@@ -1,0 +1,16 @@
+{
+  "name": "Platinum Supporter",
+  "symbol": "MUSE",
+  "description": "Send Muse to Abu Dhabi – Platinum Founder Session NFT collection for the crowdfunding project. This NFT does NOT provide any financial return. Holders get the highest level of support utilities: deep reports, playbooks, and access to a 1:1 founder session and small Founders Table discussions about going global from Japan.",
+  "image": "collection.png",
+  "external_url": "https://x.com/muse_jp_sol",
+  "properties": {
+    "files": [
+      {
+        "uri": "collection.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

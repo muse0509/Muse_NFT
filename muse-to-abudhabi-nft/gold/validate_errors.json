@@ -1,0 +1,6 @@
+[
+  {
+    "path": "assets/0.json",
+    "error": "missing field `description` at line 30 column 3"
+  }
+]
